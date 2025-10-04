@@ -1,2 +1,0 @@
-# PrivacyPolicy
-Discord Bot

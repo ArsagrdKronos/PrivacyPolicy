@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="Assets/ico.png" type="image/x-icon">
+<title>PenaltyPal</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="Assets/ddf.css">
+<script src="Assets/ccd.js" type="text/javascript"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+<!-- Navbar -->
+<nav class="bg-blue-700 text-white fixed w-full z-50 shadow-md">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+    <div class="text-2xl font-bold">PenaltyPal</div>
+    <ul class="flex space-x-6">
+      <li><a href="#about" class="hover:underline">About</a></li>
+      <li><a href="#privacy" class="hover:underline">Privacy</a></li>
+      <li><a href="#terms" class="hover:underline">Terms</a></li>
+      <li><a href="#features" class="hover:underline">Features</a></li>
+      <li><a href="#tech" class="hover:underline">Technologies</a></li>
+      <li><a href="#creators" class="hover:underline">Creators</a></li>
+      <li><a href="#bot" class="hover:underline">Bot Profile</a></li>
+      <li><a href="#contact" class="hover:underline">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="pt-28 max-w-7xl mx-auto p-6 space-y-12">
+
+  <!-- About Bot -->
+  <section id="about" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">About PenaltyPal</h2>
+    <p class="mb-2">
+      PenaltyPal is a Discord bot delivering live football scores, player and team stats, and real-time match updates. Stay updated with every goal and key moment.
+    </p>
+    <p>
+      Our goal is to provide football fans a central hub to track matches in real-time and never miss any action on the pitch.
+    </p>
+  </section>
+
+  <!-- Privacy Policy -->
+  <section id="privacy" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">Privacy Policy</h2>
+    <p class="mb-2">
+      PenaltyPal <strong>does not collect any personal information</strong> from users. The bot only displays publicly available football match data.
+    </p>
+    <p class="mb-2">
+      Users remain completely anonymous. The bot does not track, store, or share user data in any form.
+    </p>
+    <p>
+      No third-party services are used to collect user information. All alerts, scores, and stats are sourced from public APIs or official league data.
+    </p>
+  </section>
+
+  <!-- Terms of Service -->
+  <section id="terms" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">Terms of Service</h2>
+    <ul class="list-disc list-inside space-y-2 mb-2">
+      <li>Users are responsible for how they use PenaltyPal.</li>
+      <li>PenaltyPal is not responsible for the accuracy of data from external sources.</li>
+      <li>Do not use the bot in violation of Discord's Terms of Service or local laws.</li>
+      <li>The bot and its creators are not liable for any damages resulting from its use.</li>
+      <li>Unauthorized commercial use or redistribution of the bot is prohibited.</li>
+    </ul>
+    <p>
+      The Terms of Service may be updated at any time. Changes will be posted on this page.
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">Bot Features</h2>
+    <ul class="list-disc list-inside space-y-2">
+      <li>⚽ <strong>Live Scores:</strong> Real-time match results</li>
+      <li>🥅 <strong>Goals:</strong> Instant goal alerts</li>
+      <li>📊 <strong>Stats:</strong> Player and team statistics</li>
+      <li>⏱️ <strong>Live Updates:</strong> Notifications about key match events</li>
+      <li>🎯 <strong>Match Alerts:</strong> Alerts for upcoming matches of your favorite teams</li>
+    </ul>
+  </section>
+
+  <!-- Technologies -->
+  <section id="tech" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">Technologies</h2>
+    <div class="flex flex-wrap gap-12 items-center justify-center">
+      <div class="text-center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="w-20 mx-auto mb-2 animate__animated animate__bounce"/>
+        <p class="font-semibold">Python</p>
+      </div>
+      <div class="text-center">
+        <img src="https://rustfoundation.org/wp-content/uploads/2024/07/cropped-rust-lang-logo-black-192x192.png" alt="Rust" class="w-20 mx-auto mb-2 animate__animated animate__bounce"/>
+        <p class="font-semibold">Rust</p>
+      </div>
+    </div>
+    <p class="mt-4 text-center">
+      PenaltyPal is built primarily in Python for Discord integration and Rust for high-performance backend tasks. This combination ensures reliability, speed, and smooth performance.
+    </p>
+  </section>
+
+  <!-- Creators -->
+  <section id="creators" class="animate__animated animate__fadeInUp">
+    <h2 class="text-3xl font-bold text-blue-700 mb-6 text-center">Creators</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Bot Creator Card -->
+      <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transition duration-300">
+        <img src="Assets/bgstasticdark.jpg" alt="Banner" class="w-full h-32 object-cover">
+        <div class="p-6 text-center">
+          <img src="https://cdn.discordapp.com/avatars/1414724209850191962/a_744845956c770affb20a0ea872330bdc.webp?size=100" alt="Avatar" class="w-24 h-24 rounded-full mx-auto -mt-12 border-4 border-white shadow-md">
+          <h3 class="mt-4 text-xl font-bold">.copenhagen0</h3>
+          <p class="text-gray-600">Bot Creator</p>
+          <p class="mt-2 text-sm">Roles: Developer</p>
+        </div>
+      </div>
+
+      <!-- Server Creator Card -->
+      <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transition duration-300">
+        <img src="Assets/bgdark.png" alt="Banner" class="w-full h-32 object-cover">
+        <div class="p-6 text-center">
+          <img src="https://cdn.discordapp.com/avatars/826067410880692224/fcd26b3e067b8a845b4209374bd20343.webp?size=100" alt="Avatar" class="w-24 h-24 rounded-full mx-auto -mt-12 border-4 border-white shadow-md">
+          <h3 class="mt-4 text-xl font-bold">alowkol_2115</h3>
+          <p class="text-gray-600">Server Creator</p>
+          <p class="mt-2 text-sm">Roles: Owner</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Bot Profile -->
+  <section id="bot" class="animate__animated animate__fadeInUp mt-12 max-w-md mx-auto">
+    <h2 class="text-3xl font-bold text-blue-700 mb-6 text-center">Bot Profile</h2>
+    <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="Assets/bot banner.png" alt="Bot Banner" class="w-full h-32 object-cover">
+      <div class="p-6 text-center">
+        <img src="https://cdn.discordapp.com/avatars/1423964660495028364/f82e91c7bbc695c80d707b65c290cb3a.webp?size=160" alt="Bot Avatar" class="w-24 h-24 rounded-full mx-auto -mt-12 border-4 border-white shadow-md">
+        <h3 class="mt-4 text-xl font-bold">PenaltyPal</h3>
+        <p class="text-gray-600">Live Football Scores, Stats & Updates</p>
+        <p class="mt-2 text-sm">Role: Bot</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="animate__animated animate__fadeInUp mt-12 text-center">
+    <h2 class="text-3xl font-bold text-blue-700 mb-4">Contact</h2>
+    <p>
+      For questions about the bot, privacy policy, or terms of service, please contact the creators via the Discord server.
+    </p>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-gray-200 text-center p-6 mt-12">
+  &copy; 2025 PenaltyPal. All rights reserved.
+</footer>
+</body>
+</html>
